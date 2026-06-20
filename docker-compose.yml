@@ -1,0 +1,16 @@
+services:
+  siliconscope-demo:
+    build: .
+    ports:
+      - "${PORT:-8751}:8751"
+    env_file:
+      - .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8751
+      DATABASE_URL: /app/ic_database/ic_papers.sqlite
+      PUBLIC_DIR: /app/frontend/dist
+      IC_SEEKER_REQUIRE_LOGIN: 0
+    volumes:
+      - ./ic_database:/app/ic_database
+    restart: unless-stopped

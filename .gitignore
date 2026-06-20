@@ -1,0 +1,32 @@
+# Dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local runtime
+.env
+*.log
+*.err.log
+*.pid
+
+# SQLite runtime sidecars
+*.sqlite-shm
+*.sqlite-wal
+*.db-shm
+*.db-wal
+
+# Private/full corpus artifacts should never be committed to the public demo.
+ic_database/*.csv
+ic_database/raw/*
+ic_database/pdfs/*
+ic_database/pdf_inbox/*
+!ic_database/pdfs/.gitkeep
+!ic_database/pdf_inbox/.gitkeep
+!ic_database/summary.json
+!ic_database/ic_papers.sqlite
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+{
+  "name": "siliconscope-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public demo package for SiliconScope, an IC paper intelligence and discovery workbench.",
+  "scripts": {
+    "install:all": "npm --prefix backend ci && npm --prefix frontend ci",
+    "dev": "powershell -ExecutionPolicy Bypass -File ./start-dev.ps1",
+    "build": "npm --prefix frontend run build && npm --prefix backend run build",
+    "start": "node backend/dist/index.js",
+    "demo-db": "node scripts/create-demo-db.cjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
